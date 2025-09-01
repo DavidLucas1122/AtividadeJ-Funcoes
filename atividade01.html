@@ -3,19 +3,20 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="./funcoes.js" defer></script>
     <title>Atividade01</title>
 </head>
 <body>
     <h1>Exercício 01</h1>
-    <input type="text" name="" id="n1">
+    <input placeholder="Digite um Valor" name="" id="n1">
     <br>
-    <input type="text" name="" id="n2">
+    <input placeholder="Digite outro Valor" name="" id="n2">
     <br>
-    <button id="soma">Soma</button>
-    <button id="sub">Subtração</button>
-    <button id="multi">Multiplicação</button>
-    <button id="divi">Divisão</button>
+    <button onclick="somar()">Soma</button>
+    <button onclick="subtrair()">Subtração</button>
+    <button onclick="multiplicar()">Multiplicação</button>
+    <button onclick="dividir()">Divisão</button>
 
-    <h3 id="result"></h3>
+    <div id="result"></div>
 </body>
 </html>
